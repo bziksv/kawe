@@ -33,8 +33,6 @@ $this->setFrameMode(true);
                 </div>
             <? endif; ?>
 
-			<div class="cart__alert">new</div>
-
 			<ul class="cart__slider">
 				<? foreach($arResult['PHOTO'] as $photo):?>
 					<?
@@ -183,11 +181,4 @@ $this->setFrameMode(true);
             <?=($arResult['PROPERTIES']['TITLE_SLIDER']['VALUE'] ? htmlspecialcharsbx($arResult['PROPERTIES']['TITLE_SLIDER']['VALUE']) : "Рекомендуемые товары")?>
         </div>
     <? endif; ?>
-
-
-
-
-
-
-
 
