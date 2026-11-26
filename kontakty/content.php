@@ -7,7 +7,7 @@
 	 Письмо директору: <a href="mailto:director@kawe.su">director@kawe.su</a>
 </p>
 <p>
-	 Телефон: <img src="/upload/phone.jpg" style="margin: 0px 0px 0px 0px;" alt="Телефон KaWe.su">
+	 Телефон: <img src="/upload/phone.jpg" style="margin: 0px 0px 0px 0px;" alt="картинка">
 </p>
 <p>
 	 График работы менеджеров: пн-пт 9:00-19:00
