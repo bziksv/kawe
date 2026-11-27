@@ -400,3 +400,7 @@ function OnSaleComponentOrderResultPreparedHandler($order, &$arUserResult, $requ
         \Bitrix\Sale\DiscountCouponsManager::clear(true);
     }
 }
+// S4: капча на прямой заход /catalog|/product|/search (порт vilmed vm_catalog_gate)
+if (file_exists($_SERVER['DOCUMENT_ROOT'] . '/local/php_interface/include/s4_catalog_gate.php')) {
+	require_once $_SERVER['DOCUMENT_ROOT'] . '/local/php_interface/include/s4_catalog_gate.php';
+}
